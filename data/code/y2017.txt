@@ -1,0 +1,155 @@
+# CDOT 2017 Automated Enforcement Report, Appendix C (intersections issuing red light tickets in 2017).
+# Extracted from the PDF. May be missing 1-2 names with multi-word streets. Use for the year-to-year diff, not as an exact count.
+Belmont and Kedzie
+111th and Halsted
+Broadway/Sheridan and Devon
+115th and Halsted
+California and Devon
+119th and Halsted
+California and Diversey
+31st and Martin Luther King Drive
+California and Peterson
+35th and Western
+Canal and Roosevelt
+Central and Addison
+55th and Kedzie
+Central and Belmont
+55th and Pulaski
+Central and Chicago
+55th and Western
+Central and Diversey
+63rd and State
+Central and Fullerton
+71st and Ashland
+Central and Irving Park
+75th and State
+Central and Lake
+79th and Halsted
+Central and Milwaukee
+79th and Kedzie
+Cermak and Pulaski
+87th and Vincennes
+Chicago and Clark
+95th and Stoney Island
+Cicero and 47th
+99th and Halsted
+Cicero and Addison
+Addison and Harlem
+Cicero and Armitage
+Archer and Cicero
+Cicero and Chicago
+Ashland and 87th
+Cicero and Diversey
+Ashland and 95th
+Cicero and Fullerton
+Ashland and Division
+Cicero and Harrison
+Ashland and Fullerton
+Cicero and I55
+Ashland and Irving Park
+Cicero and North
+Ashland and Lawrence
+Cicero and Peterson
+Ashland and Madison
+Cicero and Washington
+Austin and Addison
+Clark and Fullerton
+Clark and Irving Park
+Irving Park and Kedzie
+Columbus and Illinois
+Irving Park and Kilpatrick
+Cortland and Ashland
+Irving Park and Laramie
+Cottage Grove and 71st
+Irving Park and Narragansett
+Damen and 63rd
+Jeffery and 95th
+Damen and Diversey
+Kedzie and 26th
+Damen and Elston
+Kedzie and 31st
+Damen and Fullerton
+Kedzie and 47th
+Diversey and Austin
+Kedzie and 63rd
+Diversey and Western
+Kedzie and 71st
+Division and Damen
+Kedzie and Armitage
+Elston and Addison
+Kimball and Diversey
+Elston and Irving Park
+Kostner and North
+Elston and Lawrence
+Lafayette and 87th
+Foster and Broadway
+Lake Shore Dr and Belmont
+Foster and Nagle
+Laramie and Fullerton
+Foster and Northwest Highway
+Laramie and Madison
+Fullerton and Narragansett
+Lasalle and Kinzie
+Grand and Oak Park
+Lawrence and Cicero
+Halsted and 103rd
+Lawrence and Western
+Halsted and 95th
+Madison and Western
+Halsted and Division
+Milwaukee and Central
+Halsted and Fullerton
+Milwaukee and Devon
+Halsted and Madison
+Milwaukee and Montrose
+Halsted and North
+Montrose and Western
+Hamlin and Lake
+Northwest Highway and Foster
+Hamlin and Madison
+Ogden and Kostner
+Harlem and Belmont
+Pershing and Western
+Hollywood and Sheridan
+Peterson and Western
+Homan/Kimball and North
+Pulaski and 63rd
+Irving Park and California
+Pulaski and 79th
+Pulaski and Archer
+Sacramento and Lake
+Pulaski and Armitage
+Sheridan and Foster
+Pulaski and Belmont
+State and 79th
+Pulaski and Chicago
+Stony Island and 76th
+Pulaski and Diversey
+Stony Island and 79th
+Pulaski and Division
+Stony Island/Cornell and 67th
+Pulaski and Foster
+Touhy and Osceola
+Pulaski and Fullerton
+Van Buren and Western
+Pulaski and Irving Park
+Wentworth and Garfield
+Pulaski and Lawrence
+Western and 63rd
+Pulaski and North
+Western and 71st
+Pulaski and Peterson
+Western and 79th
+Ridge and Clark
+Western and Addison
+Roosevelt and Halsted
+Western and Cermak
+Roosevelt and Kostner
+Western and Chicago
+Roosevelt and Pulaski
+Western and Devon
+Sacramento and Chicago
+Western and Foster
+Western and Marquette
+Western and North
+Western and Touhy

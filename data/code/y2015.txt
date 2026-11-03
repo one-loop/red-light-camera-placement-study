@@ -1,0 +1,174 @@
+111th and Halsted
+115th and Halsted
+119th and Halsted
+31st and California*
+31st and Martin Luther King Drive
+35th and Western
+4700 Western
+55th and Kedzie
+55th and Pulaski
+55th and Western
+63rd and State
+71st and Ashland
+75th and State
+79th and Halsted
+79th and Kedzie
+83rd and Stony Island*
+87th and Vincennes
+95th and Stoney Island
+99th and Halsted
+Addison and Harlem
+Archer and Cicero
+Archer/Narragansett and 55th*
+Ashland and 47th*
+Ashland and 63rd*
+Ashland and 87th
+Ashland and 95th
+Ashland and Archer*
+Ashland and Diversey*
+Ashland and Division
+Ashland and Fullerton
+Ashland and Irving Park
+Ashland and Lawrence
+Ashland and Madison
+Austin and Addison
+Austin and Irving Park
+Belmont and Kedzie
+Blue Island and Damen*
+Broadway/Sheridan and Devon
+California and Devon
+California and Diversey
+California and Peterson
+Canal and Roosevelt
+Central and Addison
+Central and Belmont
+Central and Chicago
+Central and Diversey
+Central and Fullerton
+Central and Irving Park
+Central and Lake
+Cermak and Pulaski
+Chicago and Clark
+Cicero and 47th
+Cicero and Addison
+Cicero and Armitage
+Cicero and Chicago
+Cicero and Diversey
+Cicero and Fullerton
+Cicero and Harrison
+Cicero and I55**
+Cicero and North
+Cicero and Peterson
+Cicero and Washington
+Clark and Fullerton
+Clark and Irving Park
+Columbus and Illinois
+Cornell Drive and 57th*
+Cortland and Ashland
+Cottage Grove and 71st
+Cottage Grove and 95th*
+Damen and 63rd
+Damen and Diversey
+Damen and Fullerton
+Diversey and Austin
+Diversey and Western
+Division and Damen
+Elston and Addison
+Elston and Foster*
+Elston and Irving Park
+Elston and Lawrence
+Foster and Broadway
+Foster and Nagle
+Fullerton and Narragansett
+Garfield and Ashland*
+Grand and Oak Park
+Halsted and 103rd
+Halsted and 63rd*
+Halsted and 83rd*
+Halsted and 95th
+Halsted and Division
+Halsted and Fullerton
+Halsted and Madison
+Halsted and North
+Hamlin and Lake
+Hamlin and Madison
+Harlem and Belmont
+Harlem and Northwest Hwy*
+Hollywood and Sheridan
+Homan/Kimball and North
+Irving Park and California
+Irving Park and Kedzie
+Irving Park and Kilpatrick
+Irving Park and Laramie
+Irving Park and Narragansett
+Jeffery and 79th*
+Jeffery and 95th
+Kedzie and 26th
+Kedzie and 31st
+Kedzie and 47th
+Kedzie and 63rd
+Kedzie and 71st
+Kedzie and Armitage
+Kimball and Diversey
+Kimball and Lincoln and McCormick*
+Kostner and North
+Lafayette and 87th
+Lake Shore Dr and Belmont
+Laramie and Fullerton
+Laramie and Madison
+Lasalle and Kinzie
+Lawrence and Cicero
+Lawrence and Western
+Madison and Central*
+Madison and Western
+Milwaukee and Devon
+Milwaukee and Montrose
+Montrose and Western
+Ogden and Kostner
+Pershing and Western
+Peterson and Western
+Pulaski and 63rd
+Pulaski and 79th
+Pulaski and Archer
+Pulaski and Armitage
+Pulaski and Belmont
+Pulaski and Chicago
+Pulaski and Diversey
+Pulaski and Division
+Pulaski and Foster
+Pulaski and Fullerton
+Pulaski and Irving Park
+Pulaski and Lawrence
+Pulaski and Montrose*
+Pulaski and North
+Pulaski and Peterson
+Ridge and Clark
+Roosevelt and Halsted
+Roosevelt and Kostner
+Roosevelt and Pulaski
+Sacramento and Chicago
+Sacramento and Lake
+Sheridan and Foster
+State and 79th
+Stoney Island and 76th
+Stoney Island and 79th
+Stony Island/Cornell and 67th
+Touhy and Osceola**
+Van Buren and Western
+Vincennes and 111th*
+Wentworth and Garfield
+Western and 51st*
+Western and 63rd
+Western and 71st
+Western and 79th
+Western and Addison
+Western and Armitage*
+Western and Cermak
+Western and Chicago
+Western and Devon
+Western and Foster
+Western and Fullerton
+Western and Marquette
+Western and North
+Western and Pratt*
+Western and Touhy

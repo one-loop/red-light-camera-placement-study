@@ -1,0 +1,14 @@
+# Data lives on the team Drive, not in git (see README.md, "Data setup")
+data/*
+!data/code/
+data_raw/
+census_out/
+data_work/
+*.zip
+
+# Environment and local files
+.venv/
+.claude/
+__pycache__/
+*.pyc
+.DS_Store

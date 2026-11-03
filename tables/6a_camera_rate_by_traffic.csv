@@ -1,0 +1,31 @@
+traffic_band,camera_rate,cameras,intersections,variable,group
+1,0.01818181818181818,3.0,165,% in poverty,below median
+1,0.009375,3.0,320,% in poverty,above median
+2,0.012396694214876033,3.0,242,% in poverty,below median
+2,0.01593625498007968,4.0,251,% in poverty,above median
+3,0.050980392156862744,13.0,255,% in poverty,below median
+3,0.08225108225108226,19.0,231,% in poverty,above median
+4,0.11320754716981132,30.0,265,% in poverty,below median
+4,0.11059907834101383,24.0,217,% in poverty,above median
+5,0.18181818181818182,52.0,286,% in poverty,below median
+5,0.17098445595854922,33.0,193,% in poverty,above median
+1,0.021897810218978103,3.0,137,% Black,below median
+1,0.008620689655172414,3.0,348,% Black,above median
+2,0.011673151750972763,3.0,257,% Black,below median
+2,0.01694915254237288,4.0,236,% Black,above median
+3,0.054474708171206226,14.0,257,% Black,below median
+3,0.07860262008733625,18.0,229,% Black,above median
+4,0.11152416356877323,30.0,269,% Black,below median
+4,0.11267605633802817,24.0,213,% Black,above median
+5,0.18088737201365188,53.0,293,% Black,below median
+5,0.17204301075268819,32.0,186,% Black,above median
+1,0.0125,4.0,320,% Hispanic,below median
+1,0.012121212121212121,2.0,165,% Hispanic,above median
+2,0.015209125475285171,4.0,263,% Hispanic,below median
+2,0.013043478260869565,3.0,230,% Hispanic,above median
+3,0.07196969696969698,19.0,264,% Hispanic,below median
+3,0.05855855855855856,13.0,222,% Hispanic,above median
+4,0.08695652173913043,16.0,184,% Hispanic,below median
+4,0.12751677852348994,38.0,298,% Hispanic,above median
+5,0.13736263736263737,25.0,182,% Hispanic,below median
+5,0.20202020202020202,60.0,297,% Hispanic,above median
