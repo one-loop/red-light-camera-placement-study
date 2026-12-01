@@ -16,7 +16,23 @@ cd pipeline
 ../.venv/bin/python 05_assemble.py
 cd ../analysis
 for f in 06a_descriptive 06b_strata 06c_logit 06d_robustness; do ../.venv/bin/python $f.py; done
+../.venv/bin/python 07a_wards.py             # Milestone 3 main model (~3 min)
 ```
+
+**Repo on an external or exFAT drive?** macOS writes `._*` files into
+`site-packages` there, and Python then fails at start-up with a
+`UnicodeDecodeError`. Create the environment on the internal disk instead,
+for example `python3 -m venv ~/.venvs/chicago-rlc`, and run the scripts with
+`~/.venvs/chicago-rlc/bin/python`.
+
+**Main model from Milestone 3 on.** `helpers.main_ame(s, var)` compares each
+corner only with corners in the same 2003 ward (ward fixed effects) and
+clusters errors by ward. `helpers.fe_logit(s, [vars], extra=...)` fits the
+same model with several variables or interaction terms, and
+`helpers.ame_of(r, d, var)` reads off one variable's effect in percentage
+points. In subsamples where a control no longer varies (e.g. both streets
+major only), pass `controls` from `helpers.common_support(s)`. The 06 scripts
+are unchanged and still reproduce the Milestone 2 tables exactly.
 
 `data_raw/igwz-8jzy.geojson` (community areas) comes from
 `https://data.cityofchicago.org/resource/igwz-8jzy.geojson?$limit=200`.
@@ -32,6 +48,7 @@ If the public Overpass server is busy, step 1 falls back to mirrors.
 | 04 | ¼- and ½-mile circles, area-weighted census counts, 2000 and ACS 05–09; community area; 2003 ward | `data_work/census.csv` |
 | 05 | One row per intersection, summary, maps | `data_work/analysis_table.csv`, `figures/map_*.png` |
 | 06a–d | Traffic-band chart, strata comparison, logit + timing, robustness | `tables/6*.csv`, `figures/6*.png` |
+| 07a | Main model with ward fixed effects; between- vs within-ward split; observed vs expected cameras by ward and community area; leave one out; alderman alignment (RQ3) | `tables/7a_*.csv`, `figures/7a_*.png` |
 
 ## Coding decisions (and why)
 

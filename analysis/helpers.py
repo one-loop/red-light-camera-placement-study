@@ -68,6 +68,58 @@ def logit_ame(s, var, controls=None, cluster="community_area", outcome="camera")
             "odds_ratio": float(np.exp(r.params[f"x_{var}"]))}
 
 
+# ---------------------------------------------------------------- main model
+# From Milestone 3 on, the main model compares each corner only with other
+# corners in the same 2003 ward (ward fixed effects) and clusters errors by
+# ward, the political unit that had a say over camera sites. A ward with no
+# camera says nothing about which of its corners got one, so it drops out
+# (2 wards, 73 corners in the main sample).
+#
+#   r, d = fe_logit(s, ["pct_hispanic", "pct_no_car"])   # any x_ columns
+#   ame_of(r, d, "pct_hispanic")                         # AME in pp
+#   main_ame(s, "pct_hispanic")                          # one-variable shortcut
+FE = "ward_2003"
+
+
+def within_groups(s, fe=FE, outcome="camera"):
+    """Keep the groups (wards) that hold both a camera and a no-camera corner."""
+    g = s.groupby(fe)[outcome]
+    return s[(g.transform("max") == 1) & (g.transform("min") == 0)]
+
+
+def fe_logit(s, xvars, controls=CONTROLS, fe=FE, cluster=FE, outcome="camera", extra=None):
+    """Logit of `outcome` on the x_ columns named in `xvars`, the controls,
+    any `extra` formula terms and `fe` fixed effects (fe=None for none),
+    with errors clustered by `cluster`. Returns (fitted result, data used)."""
+    xvars = [xvars] if isinstance(xvars, str) else list(xvars)
+    d = within_groups(s, fe, outcome) if fe else s
+    terms = [f"x_{v}" for v in xvars] + [t for t in (controls, extra) if t]
+    if fe:
+        terms.append(f"C({fe})")
+    r = smf.logit(f"{outcome} ~ " + " + ".join(terms), d).fit(
+        disp=0, method="newton", maxiter=200, cov_type="cluster",
+        cov_kwds={"groups": pd.factorize(d[cluster])[0]})
+    return r, d
+
+
+def ame_of(r, d, var, outcome="camera", fe=FE):
+    """Average marginal effect of x_<var> from a fe_logit fit, in pp per unit.
+    Not valid for a variable that also enters an interaction term."""
+    me = r.get_margeff(at="overall").summary_frame().loc[f"x_{var}"]
+    return {"ame_pp": 100 * me["dy/dx"], "se_pp": 100 * me["Std. Err."],
+            "lo": 100 * me["Conf. Int. Low"], "hi": 100 * me["Cont. Int. Hi."],
+            "p": me["Pr(>|z|)"], "n": int(r.nobs), "n_cam": int(d[outcome].sum()),
+            "n_groups": int(d[fe].nunique()) if fe else np.nan,
+            "odds_ratio": float(np.exp(r.params[f"x_{var}"]))}
+
+
+def main_ame(s, var, **kw):
+    """The paper's main estimate for one neighborhood variable: ward fixed
+    effects, traffic spline, road type, errors clustered by ward."""
+    r, d = fe_logit(s, var, **kw)
+    return ame_of(r, d, var, outcome=kw.get("outcome", "camera"), fe=kw.get("fe", FE))
+
+
 def strata_gap(s, var, n_bins=10):
     """Camera minus no-camera mean of x_<var> within traffic strata
     (deciles of traffic x both_arterial), averaged with camera-count weights.
