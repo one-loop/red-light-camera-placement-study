@@ -1,0 +1,7 @@
+step,intersections
+All camera intersections that lost their cameras,52
+Minus: cameras moved in 2017 under a new safety rule,-8
+Minus: cameras moved to other intersections before 2014,-5
+Removed because of low crash counts,39
+Minus: no traffic count nearby,-4
+Used in this test,35
