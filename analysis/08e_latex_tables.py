@@ -86,7 +86,7 @@ h2 = rd("7m_multiple_testing.csv").set_index("variable")
 w = rd("7a_main_model.csv").set_index("variable")
 hw = rd("8d_holm_ward.csv").set_index("measure")
 body = ("\\begin{tabular}{lcccc}\n\\hline\n"
-        " & \\multicolumn{2}{c}{City-wide (Milestone 2 model)} & \\multicolumn{2}{c}{Within ward (main model)}\\\\\n"
+        " & \\multicolumn{2}{c}{City-wide model} & \\multicolumn{2}{c}{Within ward (main model)}\\\\\n"
         "Neighborhood measure & AME [95\\% CI] & $p$ (Holm) & AME [95\\% CI] & $p$ (Holm)\\\\\n\\hline\n")
 for v in ORDER:
     body += (f"{LABEL[v]} & {ci(m2.loc[v, 'm2_ame_pp'], m2.loc[v, 'm2_lo'], m2.loc[v, 'm2_hi'])} & "
@@ -154,7 +154,7 @@ write("tab_s_checks_all.tex", body)
 # ------------------------------------------------------------- S: balance
 bal = rd("8b_balance.csv")
 body = ("\\begin{tabular}{lcccc}\n\\hline\n"
-        " & \\multicolumn{2}{c}{Milestone 2 strata} & \\multicolumn{2}{c}{Ward $\\times$ lane match}\\\\\n"
+        " & \\multicolumn{2}{c}{Traffic cells} & \\multicolumn{2}{c}{Ward $\\times$ lane match}\\\\\n"
         "Covariate (standardized difference) & Before & After & Before & After\\\\\n\\hline\n")
 a = bal[bal.comparison.str.startswith("Milestone 2")].set_index("covariate")
 b = bal[bal.comparison.str.startswith("Exact")].set_index("covariate")
@@ -180,7 +180,7 @@ st_lc = lane[lane.model == "M2 strata gap, lane-complete corners"].set_index("va
 cov = lane[lane.model.str.startswith("D coverage")].set_index("variable")
 body = ("\\begin{tabular}{lcccc}\n\\hline\n"
         " & \\multicolumn{3}{c}{Camera minus comparison, report units [95\\% bootstrap CI]} & Lane coverage\\\\\n"
-        "Measure & M2 strata, all & M2 strata, lane-complete & Ward $\\times$ lane match & pp [95\\% CI]\\\\\n\\hline\n")
+        "Measure & Traffic cells, all & Traffic cells, lane-complete & Ward $\\times$ lane match & pp [95\\% CI]\\\\\n\\hline\n")
 for v in ORDER:
     body += (f"{LABEL[v]} & {ci(st_full.loc[v, 'ame_pp'], st_full.loc[v, 'lo'], st_full.loc[v, 'hi'])} & "
              f"{ci(st_lc.loc[v, 'ame_pp'], st_lc.loc[v, 'lo'], st_lc.loc[v, 'hi'])} & "

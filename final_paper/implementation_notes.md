@@ -44,6 +44,57 @@ These notes record what was done for each step of `Milestone_3_implementation_pl
 8. **Tribune low-crash camera list (M2 feedback 7, Salem). Deferred, not dropped.** The literature review promises it as a partial check of the traffic-exposure claim, and no code uses it yet. If the list is obtained, test it like the removals: flag listed camera corners and compare their neighborhoods at equal traffic (the `07e` setup). If it cannot be obtained, say so in the Discussion's limitations.
 9. **Bibliography.** Six entries list only the first author plus "and others" (Cohn, Ko, Dahir, Peitzman, Xu, Mahmassani), and some lack page numbers. Their titles and venues are as in Saad's draft. Complete them if a full reference style is wanted.
 
+## Full-paper revision: what changed in each section
+
+The paper was revised into one argument: problem, why it matters, gap, question, approach, findings, meaning. Every number is unchanged. Neutral terms replace the "Milestone" references, and the hedges are cut; limits are stated once, in the Limitations paragraph. Please read your own sections.
+
+**Abstract (Mohamed).** Rewritten to follow the same arc. It leads with the stakes (fines, and safety only where crashes are common), then gives the within-ward income result (Holm p = 0.009), the between-ward Hispanic gap and downtown, alignment, and removals. It ends with "where, not why". It fits on page 1.
+
+**Introduction (Saad).**
+- The opening paragraphs are new: who pays (Sutton's late-fee numbers, moved up from related work), why siting decides benefit and burden (Ko, FHWA), and the doubt (IG audit, bribery conviction, the 39 low-crash removals). Then come the gap, the three questions, the approach (replacing "three choices") and the findings with their meaning.
+- **New citation:** the bribery conviction is now cited to the U.S. Attorney's press release (`doj2016` in `references.bib`).
+- **Cut:** "in 2013 the city kept four cameras slated for removal after community requests". No source was found. Restore it with a citation if you have one.
+- **Needs a source:** "community input and aldermanic support" is quoted without a citation.
+- **Added:** the speed-camera study measured politics only through voter turnout. This is the premise the closing sentence relies on.
+- The second explanation of ward fixed effects ("We test this in two ways") is removed.
+
+**Results (all).**
+- Reordered as a storyline: traffic → city-wide gaps (with distribution tests) → the Hispanic gap is weak (Holm, joint model, waves) → the gaps lie between wards and downtown drives them → within-ward income (main model, sensitivity) → road width and expressways → alignment → removals.
+- Headings now state findings.
+- The within-ward joint model with Hispanic share and no-car share moved into the within-ward section.
+- The alignment paragraph states its scope (six weakly aligned wards) in place of "we read this as suggestive".
+
+**Discussion (Mohamed).**
+- The storyline paragraph now says "our preliminary analysis".
+- Each of the three explanations names the evidence that would test it.
+- New paragraph on what the findings mean for siting policy: auditable criteria and per-site crash data.
+- Limitations are reordered by how much they affect the central inference, and each names its remedy.
+- The closing now says "no clear city-wide gap" instead of "did not put cameras in poorer … neighborhoods".
+
+**Methods.**
+- Data (Salem):
+  - The definition of a camera intersection now separates the 2003–2018 list from the by-2011 outcome.
+  - "Corner" is defined as a synonym for intersection.
+  - The 2026-map caveat appears at first use.
+  - The 447 intersections with no traffic count are counted where they drop out.
+- Statistical analysis: new paragraphs on the distribution tests, the Hispanic checks, and the ward excess-camera and alignment models. The ward model is named the "within-ward (main) model".
+
+**Supplement (Salem).**
+- S2 now says "Earlier versions of this analysis" in place of "In Milestone 2".
+- Supplementary tables are renumbered by first citation, and the text cites them by label:
+
+  | Table | Contents |
+  |---|---|
+  | S2 | Distribution tests |
+  | S3 | Balance |
+  | S4 | All checks |
+  | S5 | Cells and lanes |
+  | S6 | Ramps |
+  | S7 | Dictionary |
+  | S8 | Full models |
+
+**Tables.** The generated table labels no longer say "Milestone 2" or "M2". They now say "city-wide model" and "traffic cells" (edited in `08d` and `08e`).
+
 ## Rebuild
 
 From the repository root, run the commands in `README_pipeline.md`. The run order is 06 → 08a → 08b → 08c → 08d → 08f → 08g → 08e. Then build the paper with `cd final_paper/latex && tectonic camera_placement_paper.tex`.
