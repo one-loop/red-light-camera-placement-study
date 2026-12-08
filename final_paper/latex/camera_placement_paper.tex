@@ -291,9 +291,10 @@ show whether the within-ward income gap reflects crash need.
 
 \noindent
 Traffic and road type were the strongest predictors of where Chicago's red light cameras went. At equal
-traffic, the neighborhood mattered at two scales. Across the city, cameras went more often to wards with
-more Hispanic and more car-owning residents, a pattern that fails a correction for five tests and
-depends on the two downtown wards. Within wards, cameras went to the lower-income intersections, a
+traffic, the neighborhood mattered at two scales. In the city-wide comparison, cameras were more common
+at intersections with a higher share of Hispanic residents or a lower share of households without a car.
+After the Holm correction for five tests, only the car-ownership association remained significant.
+Both estimates weakened when we excluded the two downtown wards. Within wards, cameras went to the lower-income intersections, a
 pattern that passes the correction and survives every check except the smallest subset. Our preliminary
 analysis pointed to the Hispanic gap; the checks built to test it showed it to be a between-ward
 pattern, and the within-ward income gap became our central result.
@@ -309,23 +310,21 @@ The removals do not separate these explanations.
 The stakes are concrete. Within wards, cameras went to lower-income neighborhoods, in a city where
 low-income households pay late fees on 46\% of their tickets~\cite{sutton2022}. If crash need justified
 those sites, the cameras brought protection where it was most needed; if not, they brought fines without
-it. Because the crash basis for each site was not kept, no one can now tell which. Publishing siting
+it. We could not obtain the crash histories used to select individual sites. Publishing siting
 criteria and the crash data behind each site at installation would make such decisions auditable.
 
 Four limitations bound these conclusions. We hold traffic, not crash risk, equal. The removal test has
 35 removals and a wide interval, and it measures crash counts after installation. Our signals, lanes and
 ramps come from a 2026 map; the two-major-street check limits the signal problem, and the lane and ramp
 results describe today's roads. Census measures are apportioned by area, which assumes an even
-population within tracts.
-
-% TODO (Salem): Tribune low-crash camera list (M2 feedback 7), deferred. If obtained,
-% report it next to the removal test; if not, add a limitation saying so.
+population within tracts. We could not obtain the Tribune’s list of low-crash intersections, so the city’s
+recorded removals provide our only site-level check on crash need.
 
 In the language of our question: at equal traffic and road type, we found no clear city-wide gap in
 camera placement by income, poverty or the share of Black residents. Chicago put more cameras in some
 wards than their traffic predicts, more Hispanic wards and wards aligned with the mayor among them, and
-within wards it put them at the lower-income intersections. Whether that served safety depends on crash
-records that no longer exist.
+within wards it put them at the lower-income intersections. Without pre-installation crash histories, we cannot determine whether
+the within-ward income gap reflected differences in crash risk.
 
 
 %%%%%%%%%%%%%%%% METHODS %%%%%%%%%%%%%%%
@@ -638,12 +637,12 @@ even when two are added.
 \subsubsection*{S3. Limitations of the camera list}
 (1) Removals before 2014 could be missing. Our reports start in 2014, so if cameras were removed earlier,
 we would not see it, apart from the 5 moved intersections the audit documents. This is unlikely, because
-the program kept growing until 2011. (2) For 20 removed intersections we know the period they were
-installed (2008--2011) but not the exact year. (3) Locations of removed intersections are estimated. The
+the program kept growing until 2011. (2) For 20 removed intersections the exact installation year remains unknown. The audit count allows
+at most two of these sites to have received cameras before 2008. (3) Locations of removed intersections are estimated. The
 reports name the two streets at each intersection but give no map coordinates. We found each removed
 intersection's location using crash records that name both streets. To check this method, we applied it
 to the 149 intersections whose real coordinates the city publishes. It located 148 of them; the
-median distance from the published point was 28~m, and 147 fell within 100~m. The one large miss was
+median distance to the nearest published camera coordinate was 28~m, and 147 fell within 100~m. The one large miss was
 LaSalle Street and Kinzie Street (about 500~m), and Cicero Avenue at I-55 could not be located.
 
 \subsubsection*{S4. Road width and expressway access}
