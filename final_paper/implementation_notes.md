@@ -95,6 +95,16 @@ The paper was revised into one argument: problem, why it matters, gap, question,
 
 **Tables.** The generated table labels no longer say "Milestone 2" or "M2". They now say "city-wide model" and "traffic cells" (edited in `08d` and `08e`).
 
+## Compression pass
+
+The main text went from about 7,800 to about 3,100 words (Introduction to Methods; the Abstract is 216). The PDF went from 42 to 32 pages. The argument and every reported number are unchanged.
+
+- **Introduction.** Seven short paragraphs (stakes, why siting matters, the doubt, the gap, the question, the approach, the findings). The four related-work subsections are merged into one "Related work" subsection with four bolded paragraphs. Every citation is kept.
+- **Results.** Same storyline order, with each section cut to its key estimates. These now live only in the tables and CSVs, not in the text: odds ratios by wave, the excess-camera correlations, leave-out-ward-42 alone, poverty +1.20 and ACS poverty +1.76, the alignment rank and term checks, the 14 alternative city-wide specifications, and removal alignment p = 0.38.
+- **Discussion.** Five paragraphs: answer, explanations with tests, stakes and policy, limitations, closing.
+- **Methods.** Data and statistical analysis condensed. The detailed lane and expressway-ramp construction moved verbatim to the new **Supplementary S4**.
+- **Removed:** the Software and reproducibility paragraph, "(seed 1)", the script names and commit id in Author contributions, and the sentence about cached OpenStreetMap files. The data-availability statement still lists the data sources and the GitHub code link.
+
 ## Rebuild
 
 From the repository root, run the commands in `README_pipeline.md`. The run order is 06 → 08a → 08b → 08c → 08d → 08f → 08g → 08e. Then build the paper with `cd final_paper/latex && tectonic camera_placement_paper.tex`.
