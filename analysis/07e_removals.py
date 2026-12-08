@@ -357,8 +357,8 @@ ax.set_xlabel("Change in probability a camera was removed for low crashes (perce
               "95% CI, errors clustered by ward", fontsize=8)
 tidy(ax)
 ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.45, -0.17), ncol=2, fontsize=7.5)
-ax.set_title(f"Cameras removed for too few crashes ({int(F.logit_removed[0])} of "
-             f"{int(F.logit_n[0])}) were not in different neighborhoods", loc="left", fontsize=10.5)
+ax.set_title(f"Removal for too few crashes ({int(F.logit_removed[0])} of "
+             f"{int(F.logit_n[0])} camera corners): no clear difference by neighborhood", loc="left", fontsize=10.5)
 fig.tight_layout()
 fig.savefig(os.path.join(FIGURES, "7e_removals.png"), dpi=200, bbox_inches="tight")
 plt.close(fig)

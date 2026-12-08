@@ -41,7 +41,7 @@ not observable before 2013.
 | Census 2000 SF1 + SF3, tracts | `census_out/census2000_tracts.gpkg` (from `get_census_data.py`) | 1,344 tracts | **main** neighborhood data |
 | ACS 2005–09 5-year, tracts (2000 tract map) | `census_out/acs2009_tracts.gpkg` | 1,344 | robustness |
 | Community areas (portal `igwz-8jzy`) | `data_raw/igwz-8jzy.geojson` | 77 | city outline; clustering unit |
-| Wards, 2003–2012 map | `data/Wards_20261029.csv` | 50 wards | alternative clustering unit |
+| Wards, 2003 map, in force May 2003 – May 2015 (portal `xt4z-bnwh`) | `data/Wards_20261029.csv` | 50 wards | fixed effects and clustering unit (Milestone 3 main model) |
 | OpenStreetMap drive network + `highway=traffic_signals` | osmnx → `data_raw/chicago_drive.graphml`, `data_raw/signals.gpkg` | 31,507 nodes; 4,479 signals | the list of intersections |
 
 **Not used:**
@@ -230,7 +230,7 @@ Applied in code. The team's CSV is untouched.
   with a median (an approximation).
 - **Versions:** each variable is computed 4 ways, Census 2000 or ACS 2005–09
   by ¼ or ½ mile. Column suffixes are `_c00_q`, `_c00_h`, `_a09_q`, `_a09_h`.
-- **Areas:** community area and `ward_2003` (2003–2012 map) by nearest polygon.
+- **Areas:** community area and `ward_2003` (2003 map, in force May 2003 – May 2015) by nearest polygon.
 - **Checks:**
   - no share exceeds 100%;
   - 6 corners have fewer than 200 residents within ¼ mile;

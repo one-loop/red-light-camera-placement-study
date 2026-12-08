@@ -11,7 +11,7 @@ Median income cannot be added up, so it is a weighted average of tract
 medians, weighted by share * households (an approximation).
 
 Vintages: Census 2000 (main) and ACS 2005-09 (robustness), both on the
-2000 tract map. Also attaches the community area and the 2003-2012 ward.
+2000 tract map. Also attaches the community area and the 2003 ward (map in force May 2003 - May 2015).
 
 WRITES
   data_work/census.csv      one row per intersection_id

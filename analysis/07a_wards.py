@@ -16,7 +16,7 @@ C  ALDERMAN ALIGNMENT. The share of divided council votes on which the
    2007-11 terms, 2003 ward map). Does it predict cameras, and do the
    neighborhood gaps differ between more and less aligned wards?
 
-READS   data_work/analysis_table.csv, data/Chicago Wards 2003-2015.csv,
+READS   data_work/analysis_table.csv, data/Wards_20261029.csv (portal xt4z-bnwh),
         data/council_data/alderman_agreement_panel_2003_2017.csv
 WRITES  tables/7a_main_model.csv, tables/7a_wards.csv, tables/7a_community_areas.csv,
         tables/7a_leave_one_out.csv, tables/7a_alignment.csv,
@@ -324,7 +324,9 @@ fig.savefig(os.path.join(FIGURES, "7a_main_model.png"), dpi=200, bbox_inches="ti
 plt.close(fig)
 
 # B: ward maps
-wards = pd.read_csv(os.path.join(DATA, "Chicago Wards 2003-2015.csv"))
+# same boundary file as pipeline/04_census.py: Chicago Data Portal xt4z-bnwh,
+# "Boundaries - Wards (2003-2015)", in force May 2003 to May 2015
+wards = pd.read_csv(os.path.join(DATA, "Wards_20261029.csv"))
 wards = wards[pd.to_numeric(wards["WARD"], errors="coerce").notna()]     # drops "OUT" pieces
 wards = gpd.GeoDataFrame(wards, geometry=wards["the_geom"].map(wkt.loads), crs=4326).to_crs(CRS)
 wards = wards.dissolve(by="WARD").reset_index()

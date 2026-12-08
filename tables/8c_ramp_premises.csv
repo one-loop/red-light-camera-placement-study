@@ -1,0 +1,7 @@
+premise,model,measure,estimate,lo,hi,p,unit,n,cameras
+1 access -> camera,no ward FE (ward clusters),"ln distance to ramp terminal, per doubling",0.9471888016343982,0.09784591541665888,1.7965316878521373,0.028833493482204077,pp of P(camera),2425,184.0
+1 access -> camera,no ward FE (ward clusters),ramp terminal within 400 m (0/1),-2.285331033856741,-5.283294429693175,0.7126323619796923,0.13515738098248875,pp of P(camera),2425,184.0
+1 access -> camera,ward FE (ward clusters),"ln distance to ramp terminal, per doubling",-0.01101383697193499,-0.753883492490086,0.7318558185462161,0.9768178847204146,pp of P(camera),2352,184.0
+1 access -> camera,ward FE (ward clusters),ramp terminal within 400 m (0/1),-0.17370208658266814,-2.963457775000071,2.616053601834735,0.9028707321383718,pp of P(camera),2352,184.0
+2 Hispanic share <-> access,"across 50 wards, corner-weighted",correlation of ward mean % Hispanic with ward mean ln ramp distance,0.31044335594486244,0.052380871475882454,0.5045676761525937,,correlation (negative = Hispanic wards closer),50,
+2 Hispanic share <-> access,"within ward (OLS, ward FE, ward clusters)",change in ln ramp distance per 10 pts Hispanic,0.12573689881156053,0.0773472265420603,0.17412657108106075,3.5278034287823376e-07,ln metres (negative = closer),2425,

@@ -1,0 +1,14 @@
+\begin{tabular}{p{2.0cm}p{2.1cm}p{3.1cm}p{1.5cm}p{3.5cm}p{1.5cm}}
+\hline
+Variable & Role & Source (date) & Unit & Coding & Missing\tabularnewline
+\hline
+\raggedright Lanes, widest major street & \raggedright Robustness control & \raggedright OpenStreetMap lanes tag, cached 2026-11-03 (2026 map) & \raggedright lanes (both directions) & \raggedright Largest cross-section among the major streets at the corner; divided roads sum both carriageways; missing if untagged. Bands 1-3 / 4-5 / 6+ (model) and $\leq$5 / 6+ (matching) & \raggedright 342\tabularnewline
+\raggedright Lane value on every major street & \raggedright Sample flag & \raggedright as above (2026 map) & \raggedright 0/1 & \raggedright Defines the lane-complete subsample & \raggedright 0\tabularnewline
+\raggedright Distance to expressway ramp terminal & \raggedright Mechanism check & \raggedright OpenStreetMap motorway\_link meeting a surface street, cached 2026-11-03 (2026 map) & \raggedright ln metres & \raggedright Straight-line distance to the nearest terminal, floored at 25 m; effects per doubling & \raggedright 0\tabularnewline
+\raggedright Distance to 2006 count & \raggedright Sample flag & \raggedright derived (2006) & \raggedright metres & \raggedright Used for the 200 m sensitivity check & \raggedright 0\tabularnewline
+\raggedright Installation year & \raggedright Timing analysis & \raggedright Chicago Data Portal thvf-6diy (earliest go-live in the camera group); removed sites from the IG audit and Northwestern study (Supplementary S2) (2004-2011) & \raggedright year & \raggedright Waves 2004-06 and 2007-11; hazard model 2004-11. Known for dated camera sites only; missing = undated camera site & \raggedright 46 of 184 cameras\tabularnewline
+\raggedright Removal outcome & \raggedright Removal analysis & \raggedright Team camera history from CDOT annual reports 2014-18 (2014-2017) & \raggedright category & \raggedright January 2014 (16) and March 2015 (23) waves = removed for low crash counts; 2017 wave (8) and relocated before 2014 (5) are other removals; missing = never removed or no camera & \raggedright none (46 of 184 cameras removed)\tabularnewline
+\raggedright Aldermanic alignment with the mayor & \raggedright Political analysis & \raggedright UIC City Council voting reports (Simpson et al.), team panel data/council\_data (2003-07 and 2007-11 terms) & \raggedright \% of divided votes (per 10 points) & \raggedright Ward-level mean of the two terms' share of divided roll calls on which the alderman sided with the mayor's floor leader; joined by 2003 ward & \raggedright 0\tabularnewline
+\raggedright Strict-class street (trunk, primary or secondary) & \raggedright Sample flag & \raggedright OpenStreetMap (2026 map) & \raggedright 0/1 & \raggedright Defines the strict-roads sensitivity check & \raggedright 0\tabularnewline
+\hline
+\end{tabular}

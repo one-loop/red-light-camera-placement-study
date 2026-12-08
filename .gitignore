@@ -12,3 +12,10 @@ data_work/
 __pycache__/
 *.pyc
 .DS_Store
+
+# Run logs and LaTeX build files
+logs/
+final_paper/latex/*.log
+final_paper/latex/*.blg
+final_paper/latex/*.aux
+final_paper/latex/*.bbl
