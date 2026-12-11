@@ -24,7 +24,7 @@
 \usepackage{newtxtext,newtxmath}
 \usepackage{graphicx}
 \usepackage[letterpaper,margin=1in]{geometry}
-\linespread{1.5}
+\linespread{1}
 \frenchspacing
 \renewenvironment{abstract}
 	{\quotation}
@@ -69,10 +69,10 @@
 \maketitle
 
 \begin{abstract} \bfseries \boldmath
-Between 2003 and 2011 Chicago put red light cameras at about 190 intersections and collected
-more than \$500 million in fines. A camera prevents dangerous crashes only where they are common;
+Between 2003 and 2011 Chicago put red light cameras at about 190 intersections, and by 2014 they had
+collected about \$500 million in fines. A camera prevents dangerous crashes only where they are common;
 elsewhere it mainly issues tickets. The city says it chose sites by crash history, but its Inspector
-General could not confirm this, and the crash records behind those choices no longer exist. We asked
+General could not confirm this, and the crash records behind those choices are not public. We asked
 whether the neighborhood around an intersection predicted whether it got a camera, at equal traffic and
 road type. We rebuilt the full list of 201 intersections that ever had a camera, including 52 later
 removed or relocated, and compared them with every other signalized intersection on a
@@ -92,9 +92,9 @@ where the cameras went, not why.
 
 \noindent
 In 2003 Chicago installed its first red light cameras. By 2011 the network had grown to 384 cameras at
-about 190 intersections, the largest in the United States, and by 2015 it had raised more than
+about 190 intersections, often described as the largest in the United States, and by 2014 it had collected about
 \$500 million in fines. The fines fall unevenly: households in low-income tracts pay late fees on 46\%
-of their tickets, against 17\% in upper-income tracts~\cite{sutton2022}.
+of their camera tickets, against 17\% in upper-income tracts~\cite{sutton2022}.
 
 Where a camera goes decides who gains and who pays. Cameras cut right-angle crashes, the most dangerous
 kind, but add rear-end crashes~\cite{erke2009,gallagher2020}, so they pay off only where angle crashes
@@ -105,7 +105,7 @@ Chicago says it chose sites by crash history. In 2013 its Inspector General coul
 this~\cite{oig2013}; in 2016 a city official who oversaw the program was convicted of taking bribes from
 the camera vendor~\cite{doj2016}; and in 2014 and 2015 the city removed cameras from 39 intersections
 for having too few crashes~\cite{cdot2017}. The stated rule cannot be checked directly, because crash
-records from before the installations no longer exist.
+records from before the installations are not public.
 
 Research on traffic cameras mostly begins after installation and asks whether crashes fall and who
 pays~\cite{cohn2020,sutton2022}. The one study that related Chicago's red light cameras to their
@@ -123,7 +123,7 @@ We rebuilt the full list of 201 intersections that ever had a camera, including 
 published list omits because their cameras were removed or relocated~\cite{chicago2026cameras,cdot2014}.
 We compared them with every other signalized intersection on a major street at equal 2006 traffic and
 road type, with neighborhoods measured by the 2000 Census, before the first camera. Because the city
-says sites also depended on ``community input and aldermanic support'', our main model compares
+says sites also depended on ``community input and aldermanic support''~\cite{cdotrlc}, our main model compares
 intersections only within the same ward.
 
 Traffic and road type are the strongest predictors of placement. Across the city, camera intersections
@@ -188,10 +188,10 @@ All comparisons below hold traffic and road type equal.
 % tables/8g_distribution_tests.csv, 6b_strata_gaps.csv, 8b_balance.csv, 6c_logit.csv
 \noindent
 Before any model, two of the five neighborhood measures differ between camera and no-camera
-intersections (table~\ref{tab:distribution}): camera intersections sat in more Hispanic neighborhoods
+intersections: camera intersections sat in more Hispanic neighborhoods
 (standardized difference +0.27) and in neighborhoods with fewer households without a car ($-$0.35;
 Kolmogorov--Smirnov and Mann--Whitney $p \leq 0.006$ after Holm correction). Within 20 cells of traffic
-and road type, which balance traffic and road width (table~\ref{tab:balance}), camera intersections sat
+and road type, which balance traffic and road width, camera intersections sat
 in neighborhoods 7.2 points more Hispanic (95\% CI +1.0 to +12.9) and with 4.5 points fewer households
 without a car ($-$7.3 to $-$1.2); income, poverty and the share of Black residents show no clear
 difference. The city-wide logit agrees (Table~\ref{tab:main}): ten more points of Hispanic share raised
@@ -235,8 +235,7 @@ or community area keeps the estimate between $-$1.56 and $-$1.26 and significant
 city-wide gaps do not carry over: within wards, the Hispanic estimate is +0.29 ($p = 0.31$) and car
 ownership +0.86 ($p = 0.17$).
 
-The income result holds when we change one choice at a time (Table~\ref{tab:checks};
-table~\ref{tab:s_checks}): with 2005--09 survey data ($-$0.74 per \$10,000 in 2009 dollars, against
+The income result holds when we change one choice at a time (Table~\ref{tab:checks}): with 2005--09 survey data ($-$0.74 per \$10,000 in 2009 dollars, against
 1999 dollars for the Census; $p = 0.041$), half-mile circles ($-$1.42), a stricter road filter
 ($-$1.63), and only intersections of two major streets ($-$2.00; $p = 0.004$), the subset least
 affected by signals added after 2011. It does not hold among the 756 intersections with a traffic count
@@ -246,14 +245,14 @@ within 200 m ($-$0.18; $p = 0.83$), a subset that keeps only 72 cameras in 36 wa
 % tables/8b_*.csv, 8c_*.csv
 \noindent
 A commuter-route explanation would attribute the Hispanic gap to the roads rather than the residents.
-We tested two road features from OpenStreetMap~\cite{osm2026} (Supplementary S4). Lane data cover 67\% of
+We tested two road features from OpenStreetMap~\cite{osm2026}. Lane data cover 67\% of
 intersections and are missing more often at no-camera intersections in more Hispanic neighborhoods
 ($-$2.71 points per 10 points; $p = 0.004$). Restricting to lane-complete intersections raises the
 within-ward Hispanic estimate to +1.08, but adding lane counts to that sample changes little (+1.19),
 so the rise comes from the restriction, not from road width. The income estimate holds in both
 ($-$1.63 and $-$1.81) and in an exact match on ward, road type, traffic and lane band (118 of 184
-cameras matched; \$1,900 lower median income, 95\% CI $-$\$3,900 to $-$\$100; table~\ref{tab:gaps}).
-Expressway access fails both premises of the explanation (table~\ref{tab:ramps}): camera intersections
+cameras matched; \$1,900 lower median income, 95\% CI $-$\$3,900 to $-$\$100).
+Expressway access fails both premises of the explanation: camera intersections
 were slightly farther from expressway ramps, not closer, and more Hispanic wards were also farther away
 (correlation of ward averages +0.31). Adding ramp access leaves the within-ward income estimate at
 $-$1.41.
@@ -301,19 +300,19 @@ pattern, and the within-ward income gap became our central result.
 
 Three explanations fit the income gap. If lower-income intersections had more right-angle crashes, the
 city's stated rule would place cameras there; per-intersection crash records from before 2011 would
-test this. A siting process that answers to ``community input and aldermanic support'' can favor
+test this. A siting process that answers to ``community input and aldermanic support''~\cite{cdotrlc} can favor
 intersections whose residents are less able to object, as complaint-driven systems do
 elsewhere~\cite{kontokosta2021}; records of which sites were requested or opposed would test this.
 Income may also stand in for unmeasured road features such as turning volumes or pedestrian activity.
 The removals do not separate these explanations.
 
 The stakes are concrete. Within wards, cameras went to lower-income neighborhoods, in a city where
-low-income households pay late fees on 46\% of their tickets~\cite{sutton2022}. If crash need justified
+low-income households pay late fees on 46\% of their camera tickets~\cite{sutton2022}. If crash need justified
 those sites, the cameras brought protection where it was most needed; if not, they brought fines without
 it. We could not obtain the crash histories used to select individual sites. Publishing siting
 criteria and the crash data behind each site at installation would make such decisions auditable.
 
-Four limitations bound these conclusions. We hold traffic, not crash risk, equal. The removal test has
+Five limitations bound these conclusions. We hold traffic, not crash risk, equal; state crash files from 2005 onward exist but are not public, and obtaining them would let us hold crash risk equal for most installations. The removal test has
 35 removals and a wide interval, and it measures crash counts after installation. Our signals, lanes and
 ramps come from a 2026 map; the two-major-street check limits the signal problem, and the lane and ramp
 results describe today's roads. Census measures are apportioned by area, which assumes an even
@@ -337,7 +336,7 @@ one street is a major road, using OpenStreetMap~\cite{osm2026,boeing2017}: 2,878
 describing its surroundings we also call an intersection a corner. The list comes from the 2026 map and
 can include signals added after 2011; a check restricted to intersections of two major streets
 addresses this. The city's published camera list omits removed cameras, so we used our rebuilt list of
-201 camera intersections (Supplementary S1). The outcome is whether an intersection had a camera by
+201 camera intersections. The outcome is whether an intersection had a camera by
 2011. Removed intersections count as camera intersections; 6 intersections first equipped after 2011 or
 with an unclear history are excluded.
 
@@ -353,10 +352,10 @@ use half-mile circles and the 2005--09 American Community Survey~\cite{acs2009}.
 
 \textbf{Wards, alignment and dates.} Each intersection is placed in its ward using the boundaries in
 force from 2003 to 2015~\cite{chicagowards}. Alignment is the share of divided council votes on which
-the alderman sided with the mayor, averaged over the 2003--07 and 2007--11 terms~\cite{simpson2017}.
+the alderman sided with the mayor, averaged over the 2003--07 and 2007--11 terms~\cite{simpson2017}. For removals, we use the
+2011--15 term, the council in office during both removal waves.
 Installation years come from the city's list for active cameras and from the Northwestern study and the
-Inspector General audit for removed ones (Supplementary S2). Table~\ref{tab:dict} defines every
-variable.
+Inspector General audit for removed ones.
 
 \subsection*{Statistical analysis}
 \noindent
@@ -369,8 +368,7 @@ where $\alpha_{w(i)}$ is the effect of intersection $i$'s ward, $x_i$ is one nei
 with four degrees of freedom, and the controls mark intersections of two major streets and the number
 of legs. Ward effects compare each intersection only with others in its ward; the two wards without both
 a camera and a no-camera intersection drop out. Errors are clustered by ward. We report average marginal
-effects in percentage points with 95\% confidence intervals; table~\ref{tab:full_ward} gives every
-coefficient. A linear probability model, a conditional logit, community-area fixed effects and
+effects in percentage points with 95\% confidence intervals. A linear probability model, a conditional logit, community-area fixed effects and
 leave-one-out refits by ward and community area serve as checks.
 
 \textbf{City-wide comparisons.} The city-wide model is the same logit without ward effects, clustered by
@@ -481,8 +479,7 @@ the 138 that kept theirs, with the same controls and errors clustered by ward.
 	\caption{\textbf{The within-ward income result under every check.} The main ward model with one choice
 		changed at a time. Average marginal effects in percentage points [95\% CI], errors clustered by
 		ward. Lane-complete corners are those where every major street has a lane value; ramp access is the
-		log distance to the nearest point where an expressway ramp meets a surface street. All five measures
-		are in table~\ref{tab:s_checks}.}
+		log distance to the nearest point where an expressway ramp meets a surface street.}
 	\label{tab:checks}
 	\fittable{tables/tab_checks.tex}
 \end{table}
@@ -529,257 +526,11 @@ the Hispanic gap and wrote the Abstract.
 \paragraph*{Competing interests:}
 There are no competing interests to declare.
 \paragraph*{Data and materials availability:}
-Code:\\ \url{https://github.com/one-loop/red-light-camera-placement-study}.\\ All inputs are public: the
+All inputs are public: the
 Chicago Data Portal datasets thvf-6diy, pfsx-4n4m, gc7y-n4xa, xt4z-bnwh and igwz-8jzy; Census 2000 and
 ACS 2005--09 tract tables; OpenStreetMap; CDOT annual reports 2014--2018.
 
-\subsection*{Supplementary materials}
-Supplementary Text S1 to S4\\
-Figure S1\\
-Tables S1 to S8
-
 %%%%%%%%%%%%%%%% END OF MAIN TEXT %%%%%%%%%%%%%%%
-\newpage
-
-%%%%%%%%%%%%%%%% START OF SUPPLEMENT %%%%%%%%%%%%%%%
-\renewcommand{\thefigure}{S\arabic{figure}}
-\renewcommand{\thetable}{S\arabic{table}}
-\renewcommand{\theequation}{S\arabic{equation}}
-\renewcommand{\thepage}{S\arabic{page}}
-\setcounter{figure}{0}
-\setcounter{table}{0}
-\setcounter{equation}{0}
-\setcounter{page}{1}
-
-\begin{center}
-\section*{Supplementary Materials for\\ \scititle}
-Mohamed, Salem~Al~Shamsi, Saad, Daniar
-\end{center}
-
-\subsubsection*{This PDF file includes:}
-Supplementary Text S1 to S4\\
-Figure S1\\
-Tables S1 to S8
-
-\newpage
-
-%%%%%%%%%%%%%%%% SUPPLEMENTARY TEXT (Salem) %%%%%%%%%%%%%%%
-\subsection*{Supplementary Text}
-As in Methods, we count intersections, not cameras.
-
-\subsubsection*{S1. Rebuilding the list of camera intersections}
-\textbf{Why we needed a full list.} To compare intersections that got cameras with intersections that did
-not, we need to know every intersection that ever had a camera.
-
-\textbf{Why the city's list was not enough.} The City of Chicago's data portal lists only the
-intersections whose cameras are still running today: 149 intersections~\cite{chicago2026cameras}. But
-at its peak in 2011, the program covered 190 intersections~\cite{cdot2014}. The intersections whose
-cameras were later removed are missing from the city's list. If we had used it as it is, these
-intersections would have been counted as never having had a camera, and real camera intersections would
-have ended up in our comparison group.
-
-\textbf{How we rebuilt the list.} We used the annual reports of the Chicago Department of Transportation
-(CDOT) for 2014 to 2018~\cite{cdot2014}. Each report lists every intersection where cameras issued
-tickets that year. We compared each year's list with the next year's list. If an intersection was on
-one list but not on the next, its cameras had been removed. This gave us \textbf{201 camera
-intersections}: 149 that still had cameras in 2018 and 52 that had lost them (table~S1).
-
-\begin{table}[h]
-	\centering
-	\caption{\textbf{Number of camera intersections over time.}}
-	\small
-	\begin{tabular}{llr}
-		\hline
-		What happened & When & Camera intersections\\
-		\hline
-		Peak of the program & 2011 & 190\\
-		Cameras removed for low crash counts & January 2014 & 174 ($-$16)\\
-		Cameras removed for low crash counts & March 2015 & 151 ($-$23)\\
-		Cameras moved under a new safety rule & 2017 & 143 ($-$8)\\
-		New intersections added & 2016--2018 & 149 (+6)\\
-		Cameras moved to other intersections & before 2014 & 5, listed separately\\
-		\hline
-	\end{tabular}
-\end{table}
-
-\textbf{How we know the list is right.} We checked it against three independent sources. (1) CDOT's own
-numbers: CDOT's reports give the same totals as every row of table~S1. CDOT also states that between
-2013 and 2016 it removed cameras from ``39 intersections based on review of crash data''~\cite{cdot2017},
-which equals our two low-crash waves: 16 + 23 = 39. (2) The Northwestern University study, commissioned
-by the city, lists the removal date of every camera it analysed~\cite{mahmassani2017}. It covers 85 of
-our intersections, and at all 85 its dates agree with our list. (3) The 2013 Inspector General audit
-counts 197 camera intersections up to 2013~\cite{oig2013}. Our list has 195 for the same period, a
-difference of only two.
-
-\subsubsection*{S2. Installation years for removed intersections}
-\textbf{Why we need installation years.} Our timing analysis asks whether the city chose different
-neighborhoods in different periods. It splits camera intersections into those that got cameras early
-(2004--2006) and those that got them late (2007--2011). The city's list gives an installation date only
-for intersections whose cameras are still running, so for the 52 removed intersections it gives none. Earlier
-versions of this analysis left these intersections out of the timing analysis.
-
-\textbf{How we found the years.} We filled the gap with two other sources. The Inspector General
-audit~\cite{oig2013} gives exact dates (2006--2008) for the 5 intersections whose cameras the city moved.
-The Northwestern study~\cite{mahmassani2017} gives exact dates for both cameras at 27 intersections, all
-installed in 2008 or 2009. For the remaining 20, the audit states that 67 intersections received cameras
-before 2008; we already know the installation year of 65 of them, so at most 2 of the 20 can be early,
-and the others must have been installed in 2008 or later.
-
-\textbf{Result.} We reran the timing analysis with the removed intersections added back, each placed in
-its early or late group. Within the same ward, \$10,000 more in median income lowered the chance of a
-camera in the late group by 1.16 percentage points when the removed intersections were left out (109
-camera intersections), by 1.21 points when the 27 with exact dates were added (134), and by 1.24 points
-when all of them were added (153). All three results are statistically significant ($p < 0.02$). The late-wave
-income estimate changed little under the tested date assignments. The early
-group is too small to say the same: it has only about 30 camera intersections, and its results shift
-even when two are added.
-
-\subsubsection*{S3. Limitations of the camera list}
-(1) Removals before 2014 could be missing. Our reports start in 2014, so if cameras were removed earlier,
-we would not see it, apart from the 5 moved intersections the audit documents. This is unlikely, because
-the program kept growing until 2011. (2) For 20 removed intersections the exact installation year remains unknown. The audit count allows
-at most two of these sites to have received cameras before 2008. (3) Locations of removed intersections are estimated. The
-reports name the two streets at each intersection but give no map coordinates. We found each removed
-intersection's location using crash records that name both streets. To check this method, we applied it
-to the 149 intersections whose real coordinates the city publishes. It located 148 of them; the
-median distance to the nearest published camera coordinate was 28~m, and 147 fell within 100~m. The one large miss was
-LaSalle Street and Kinzie Street (about 500~m), and Cicero Avenue at I-55 could not be located.
-
-\subsubsection*{S4. Road width and expressway access}
-\textbf{Lanes.} For each intersection we rebuilt the merged street graph used to define the universe and
-read the OpenStreetMap \texttt{lanes} tag on the edges of each major street that touch it. Each two-way
-segment's lanes value counts both directions; we dropped the duplicate copy of each two-way segment. For
-one-way segments we compared travel directions: segments running in opposite directions mark a divided
-road, whose cross-section is the sum of the two carriageways (or twice the tagged one if only one side
-is tagged), while segments running one way mark a one-way street. A street's value is its widest leg,
-and the intersection's value is its widest major street. The tag includes turn lanes, so it measures
-the approach rather than through capacity. We fixed two bands from road geometry before looking at
-outcomes: 1--3, 4--5 and 6 or more lanes (at most one, two, or three or more marked lanes per
-direction, allowing for a center lane) for the model, and 5 or fewer versus 6 or more for matching. The
-main lane check fits the within-ward model three times, on all corners, on corners where every major
-street has a lane value, and on those corners with lane band added, so that the effect of losing
-corners can be told apart from the effect of adjusting for lanes. We also fit the ward model with lane
-completeness as the outcome among no-camera corners, to test whether missing lane data depend on the
-neighborhood. The secondary check matches exactly on ward, both-major status, traffic tertile (cut at
-16,800 and 24,800 cars a day) and lane band; a camera is matched if its cell holds at least one
-no-camera corner, and gaps use camera-count weights and 1,000 community-area bootstrap draws. Its rules,
-including the 60\% minimum matched share, were fixed before any neighborhood gap was computed.
-
-\textbf{Expressway access.} We test the commuter-route explanation through access to the
-expressways: if cameras went to the routes commuters use to reach them, camera corners
-should lie closer to ramps, and more Hispanic wards should have better access. A ramp terminal is a node of the unmerged street graph where an expressway
-ramp (\texttt{motorway\_link}) meets a primary, secondary, tertiary, unclassified or residential street,
-or one of their slip roads. Ramps that only join expressways or Lake Shore Drive are not terminals, and
-a bridge without a ramp shares no node with the expressway, so overpasses are excluded. We checked the
-terminals on maps of four interchanges (fig.~\ref{fig:ramps}). Access is the natural log of the straight-line
-distance in meters to the nearest terminal, floored at 25 m because corners that are themselves
-terminals lie within the 15--30 m merging radius; effects are reported per doubling of the distance. We
-tested the two premises directly: whether access predicts a camera at equal traffic and road type (with
-and without ward effects), and whether more Hispanic wards have better access (the corner-weighted
-correlation of ward averages, with a 1,000-draw bootstrap over wards). We then fit the between/within
-model with and without access, split the same way into its ward average and the within-ward deviation,
-on the same 2,425 corners. The change in each between-ward estimate has a 95\% interval from 1,000
-resamples of whole wards.
-
-\clearpage
-
-%%%%%%%%%%%%%%%% SUPPLEMENTARY FIGURE AND TABLES (Daniar) %%%%%%%%%%%%%%%
-\begin{figure}[p]
-	\centering
-	\includegraphics[width=0.9\textwidth]{8c_ramp_terminals}
-	\caption{\textbf{Ramp terminals used for the expressway-access measure.} Four interchanges from the 2026
-		OpenStreetMap network; each panel is 2.4~km wide. Crosses mark nodes where an expressway ramp meets a
-		surface street; expressways crossing a street without a ramp (overpasses) produce no terminal. The
-		Stevenson Expressway at Cicero Avenue panel contains a camera site. Across the city there are 384
-		terminals; the median study corner is 1.0~km from the nearest one.}
-	\label{fig:ramps}
-\end{figure}
-
-\begin{table}[p]
-	\centering
-	\caption{\textbf{Testing what the distribution plots show.} Camera corners (184) against no-camera
-		corners (2,241) in the main sample. SMD: standardized mean difference, the difference in means over
-		the pooled standard deviation ($|$SMD$|$ above 0.1 is the usual flag for imbalance). Raw columns:
-		two-sided Kolmogorov--Smirnov (KS) and Mann--Whitney (MW) tests, Holm-adjusted across the five
-		measures; they treat corners as independent. Equal traffic and road type: the SMD within the 20
-		cells of traffic tenths crossed with both-major status, weighted by cameras per cell, with a 95\%
-		interval from 1,000 community-area resamples.}
-	\label{tab:distribution}
-	\fittable{tables/tab_s_distribution.tex}
-\end{table}
-
-\begin{table}[p]
-	\centering
-	\caption{\textbf{Balance before and after the two comparisons.} Standardized mean difference (camera
-		minus no-camera, divided by the pooled standard deviation). ``After'' weights each cell by its number
-		of cameras. The traffic cells are tenths of traffic by both-major status on the main sample; the
-		ward $\times$ lane match is exact on ward, both-major status, traffic tertile and lane band, on
-		lane-complete corners.}
-	\label{tab:balance}
-	\fittable{tables/tab_s_balance.tex}
-\end{table}
-
-\begin{table}[p]
-	\centering
-	\caption{\textbf{All five measures under every version of the within-ward model.} Average marginal
-		effect in percentage points ($p$-value), ward-clustered errors. Sample sizes are in
-		Table~\ref{tab:checks}.}
-	\label{tab:s_checks}
-	\fittable{tables/tab_s_checks_all.tex}
-\end{table}
-
-\begin{table}[p]
-	\centering
-	\caption{\textbf{Cell comparisons and lane coverage.} Camera minus comparison means within cells, in
-		report units (10 percentage points or \$10,000), with 95\% intervals from 1,000 community-area
-		bootstrap draws. The last column is the ward model with ``every major street has a lane value'' as
-		the outcome among no-camera corners, in percentage points per unit of each measure.}
-	\label{tab:gaps}
-	\fittable{tables/tab_s_gaps.tex}
-\end{table}
-
-\begin{table}[p]
-	\centering
-	\caption{\textbf{The expressway-access hypothesis.} (\textbf{Top}) The two premises. (\textbf{Bottom})
-		The between/within decomposition without and with ramp access (ward average and within-ward
-		deviation of log distance), on the same 2,425 corners; average marginal effects in percentage points
-		($p$-value); change with a 95\% interval from 1,000 ward resamples.}
-	\label{tab:ramps}
-	\texttable{tables/tab_s_ramp_premises.tex}
-	\vspace{1em}
-	\texttable{tables/tab_s_ramp_test.tex}
-\end{table}
-
-\begin{table}[p]
-	\centering
-	\caption{\textbf{Variable dictionary.} Sources, dates, units, coding, and missing values among the
-		2,425 corners of the main sample. The continuation adds the variables used in the checks and in the
-		timing, removal and alignment analyses (installation wave, removal outcome, aldermanic
-		alignment).}
-	\label{tab:dict}
-	\texttable{tables/tab_s_dictionary_a.tex}
-\end{table}
-
-\begin{table}[p]
-	\centering
-	\textbf{Table~\ref{tab:dict} (continued). Variables used in the checks and in the timing, removal and alignment analyses.}\par\medskip
-	\texttable{tables/tab_s_dictionary_b.tex}
-\end{table}
-
-\begin{table}[p]
-	\centering
-	\caption{\textbf{Full coefficients of the main model.} Logistic regression with ward fixed effects,
-		one model per neighborhood measure (columns). Log-odds coefficients with ward-clustered standard
-		errors in parentheses and $p$-values below; the four traffic-spline basis terms are not
-		interpretable one by one and together describe how the camera rate rises with traffic, so we also
-		report a joint Wald test that all four are zero. The last row gives the average marginal effect
-		of the measure, in percentage points [95\% CI]. Intercept refers to the reference ward.}
-	\label{tab:full_ward}
-	\fittable{tables/tab_s_full_ward.tex}
-	\vspace{1em}
-	\par\small\textbf{Same, city-wide model} (no ward effects; standard errors clustered by the
-	77 community areas, as in the paper's city-wide estimates).\par\medskip
-	\fittable{tables/tab_s_full_m2.tex}
-\end{table}
+% Supplementary materials removed (team decision, Dec 11). The full text and tables are in git history.
 
 \end{document}
